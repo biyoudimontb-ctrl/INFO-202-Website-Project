@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Meet</title>
+    <link rel="stylesheet" href="petyourpet.css">
+</head>
+<body>
+    <a href="petyourpet.html" class="corner-logo">
+        <img src="logo.png" alt="Pet Your Pet logo">
+    </a>
+
+    <div class="navbar">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="meet.html"class="active">Meet</a></li>
+        </ul>
+    </div>
+
+   <div class="hero">
+        <h1>Meet the Pets</h1>
+        <p class="home-text">Is there a pet that caught your eye? You can make an appointment and come visit and see them in person! Simply go through the registration process and get one step closer to getting a new best friend!<br><br>
+
+    Have any questions? Feel free to contact us @ <a href="mailto:petyourpet@gmail.com">petyourpet@gmail.com</a><br><br>
+
+Want to food, treats, and more for your pet? Visit: <a href="https://www.petsuppliesplus.com/?gad_source=1&gad_campaignid=21972129031&gclid=Cj0KCQiA6NTJBhDEARIsAB7QHD0SYgG2iY5BnFyzimw_YTKFw-rrIn5eoiG7GwOl8kLUkWuB3q0aOm4aAk-aEALw_wcB">Pet Supplies Plus</a>
+</p>
+    </div>
+<div class="formm">
+    <form id="petform">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name">
+        <label for="pet">Which Pet?</label>
+        <select id="pet" name="pet">
+            <option value="">Select which pet</option>
+            <option value="Pluto">Pluto</option>
+            <option value="Feeby">Feeby</option>
+            <option value="Levi & Lucy">Levi & Lucy</option>
+            <option value="Jimbo">Jimbo</option>
+            <option value="Bloop">Bloop</option>
+            <option value="Daisy">Daisy</option>
+        </select>
+
+         <label for="phonenumber">Phone Number:</label>
+        <input type="text" id="phonenumber" name="phonenumber">
+
+        <label> Do you want us to send you reminders for your appointment?</label>
+        <div class="yesno">
+            <input type="radio" id="yes" name="reminders" value="Yes">
+            <label for="yes">Yes</label>
+            <input type="radio" id="no" name="reminders" value="No">
+            <label for="no">No</label>
+        </div>
+        
+        <button type ="submit">Submit</button>
+        </form>
+
+        <script>
+    const form = document.getElementById("petform");
+    form.addEventListener("submit", function(event) {
+    event.preventDefault(); //prevent page reload
+
+        const name = document.getElementById("name").value.trim();
+        const pet = document.getElementById("pet").value;
+        const phonenumber = document.getElementById("phonenumber").value.trim();
+        const reminders = document.querySelector('input[name="reminders"]:checked');
+        
+        if (!name || !pet || !phonenumber || !reminders) {
+            alert("Please fill out all the questions.");
+        return;
+        }
+
+alert("Thank you. Your new best friend awaits!");
+form.reset();
+});
+</script>
+
+        <footer class="site-footer">
+    <p>@PetYourPet 2025</p>
+</footer>

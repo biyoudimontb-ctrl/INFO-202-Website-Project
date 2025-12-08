@@ -1,0 +1,43 @@
+body{
+    font-family:Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+table { 
+        border-collapse: collapse;
+        width:100%
+ }
+
+td, th {
+        border: 1px solid #dddddd;
+        text-align: left;
+        padding: 8px
+ }
+
+ p{
+        margin-bottom: 20px;
+    }
+
+
+.navbar {
+    padding: 10px 20px;
+    text-align: right;
+    font-family: Arial, sans-serif;
+}
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar a {
+text-decoration: none;
+color: #aaa;
+font-weight: normal;
+padding: 6px 10px;
+transition: color 0.3s, background-color 0,3s;
+}
+
+.navbar a.active {
+    font-weight: bold;
+    color: #000;
+}
